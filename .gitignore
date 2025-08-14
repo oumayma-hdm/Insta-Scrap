@@ -1,0 +1,27 @@
+# OS
+Thumbs.db
+.DS_Store
+
+# Environment files
+.env
+.env.*
+*.env
+
+# n8n local workspace
+.n8n/
+n8n/
+
+# IDE/editor
+.vscode/
+.idea/
+
+# Node
+node_modules/
+
+# Secrets
+*.secrets
+*.key
+
+# Do not publish sensitive original workflow
+Insta Scrapping .json
+
